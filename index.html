@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Malachy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="title-phase" class="phase active">
+            <h1 id="title">Malachy</h1>
+            <div id="mic-prompt">Requesting microphone access...</div>
+        </div>
+
+        <div id="opening-phase" class="phase">
+            <div id="opening-scroll" class="scroll-container">
+                <div id="opening-script" class="opening-text"></div>
+                <button id="test-button" class="action-button">TEST</button>
+            </div>
+        </div>
+
+        <div id="test-phase" class="phase">
+            <div id="test-feedback" class="feedback-text"></div>
+            <button id="begin-button" class="action-button hidden">BEGIN</button>
+            <div id="test-gain-meter" class="gain-meter-container">
+                <div class="gain-bar">
+                    <div class="gain-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="performance-phase" class="phase">
+            <div id="section-instruction" class="section-text"></div>
+            <div id="guiding-instruction" class="guiding-text"></div>
+            <div id="performance-gain-meter" class="gain-meter-container">
+                <div class="gain-bar">
+                    <div class="gain-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="end-phase" class="phase">
+            <div class="end-text">End of prophecy.</div>
+        </div>
+
+        <!-- Composer Tools -->
+        <button id="composer-toggle" class="composer-toggle" title="Edit Instructions & Score">✎ Score Editor</button>
+        <div id="composer-modal" class="composer-modal">
+            <div class="composer-content">
+                <div class="composer-header">
+                    <h2>Composer Tools</h2>
+                    <button id="close-composer" class="close-btn">×</button>
+                </div>
+                <p class="composer-help">Edit the JSON below to change text, timings, and reactivity logic. Changes persist in your browser.</p>
+                <textarea id="score-editor" spellcheck="false"></textarea>
+                <div class="composer-actions">
+                    <button id="save-score" class="primary-btn">Save & Reload</button>
+                    <button id="reset-score" class="secondary-btn">Reset to Defaults</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
