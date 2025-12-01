@@ -327,16 +327,18 @@ class MalachyApp {
         
         // Loop through SECTIONS object to find current range
         // SECTIONS is {1: {startTime, endTime}, 2: ...}
+        let maxEndTime = 0;
         for (const id in this.score.sections) {
             const sec = this.score.sections[id];
+            if (sec.endTime > maxEndTime) maxEndTime = sec.endTime;
+            
             if (elapsed >= sec.startTime && elapsed < sec.endTime) {
                 targetId = parseInt(id);
-                break;
             }
         }
         
         // If past last section
-        if (elapsed >= 540) {
+        if (elapsed >= maxEndTime) {
             this.endPerformance();
             return;
         }

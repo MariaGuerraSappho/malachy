@@ -55,7 +55,7 @@ From then on, I will guide you.`,
     sections: {
         1: {
             startTime: 0,
-            endTime: 60,
+            endTime: 50,
             title: "Devout Counterpoint",
             description: "Quiet. Restrained. Held together.",
             instructions: {
@@ -81,8 +81,8 @@ From then on, I will guide you.`,
             }
         },
         2: {
-            startTime: 60,
-            endTime: 90,
+            startTime: 50,
+            endTime: 80,
             title: "A Small Melody Appears",
             description: "A small idea emerges briefly.",
             instructions: {
@@ -106,8 +106,8 @@ From then on, I will guide you.`,
             }
         },
         3: {
-            startTime: 90,
-            endTime: 180,
+            startTime: 80,
+            endTime: 150,
             title: "Breakage",
             description: "The order begins to fracture.",
             instructions: {
@@ -131,8 +131,8 @@ From then on, I will guide you.`,
             }
         },
         4: {
-            startTime: 180,
-            endTime: 270,
+            startTime: 150,
+            endTime: 220,
             title: "Chaos",
             description: "The structure collapses.",
             instructions: {
@@ -157,8 +157,8 @@ From then on, I will guide you.`,
             }
         },
         5: {
-            startTime: 270,
-            endTime: 360,
+            startTime: 220,
+            endTime: 300,
             title: "Return of the Melody",
             description: "A single line rises from the noise.",
             chant_sequence: [
@@ -185,8 +185,8 @@ From then on, I will guide you.`,
             }
         },
         6: {
-            startTime: 360,
-            endTime: 480,
+            startTime: 300,
+            endTime: 380,
             title: "Chant With the Room",
             description: "The room joins the prophecy.",
             instructions: {
@@ -209,8 +209,8 @@ From then on, I will guide you.`,
             }
         },
         7: {
-            startTime: 480,
-            endTime: 540,
+            startTime: 380,
+            endTime: 420,
             title: "Dissolution",
             description: "The prophecy fades.",
             instructions: {
