@@ -2,8 +2,8 @@ export const DEFAULT_SCORE = {
     openingScript: `Hello Henry.
 Welcome to Malachy.
 
-I am Malachy, the saint who foresaw many things,
-most of them incorrectly, but with enormous confidence:
+I am Malachy, the saint who foresaw many things
+most of them incorrectly, but with enormous confidence
 the rise of the false pope,
 the collapse of seventeen minor empires,
 and the unfortunate popularity of the soprano recorder.
@@ -14,213 +14,206 @@ I will listen to you
 and guide you
 as we enter this small prophecy together.
 
-This piece is a communion. It begins quietly, becomes chaotic,
-and eventually a chant emerges. That is all you need to know.
-Here are the words for your chant:
+ This piece is a communion, which starts out, gets chaos, and then a chant emerges. Thats it really. Here are the words for your chant. :
 Prophecy loves company.
 
 Choose your own melody and rhythm.
-I will ask for it at some point.
-
-All you need to do is improvise.
-I will give you instructions along the way.
-If I say nothing for a while,
-just continue as you are.
+ I will ask for it at some point.
 
 Before anything begins,
 we must be sure we can hear one another.
-Please make a sound, any sound,
+You will make a sound, any sound
 and if I hear you,
 I will say something reassuring.
 
 Once we have confirmed this,
-you will tap Begin.
-From then on, I will guide you.`,
+you will tap Begin`,
 
     testFeedback: {
-        success: [
+        "success": [
             "Yes, I heard that. Slightly questionable choice, but accepted.",
             "Any sound but that one — but fine, I'll take it.",
             "Ah! You ARE alive.",
-            "Good. I hear you.",
-            "Excellent — the prophecy twitches."
+            "God. I hear you.",
+            "Excellent — the prophecy is with you."
         ],
-        noSound5s: "Hmm… I am not yet convinced you are alive.",
-        noSound10s: "Try again, Henry. A saint's ears are symbolic, but they do work.",
-        noSound15s: "I suggest sound. Any sound. Even a disappointed sigh will do."
+        "noSound5s": "Hmm… I am not yet convinced you are alive.",
+        "noSound10s": "Try again, Henry. A saint's ears are symbolic, but they do work.",
+        "noSound15s": "I suggest sound. Any sound. Even a disappointing one will do."
     },
 
-    beginText: `Okay, Henry. Let us begin.`,
+    beginText: "Okay, Henry. Let us begin. We are starting out traditional, because why not",
 
     sections: {
-        1: {
-            startTime: 0,
-            endTime: 50,
-            title: "Devout Counterpoint",
-            description: "Quiet. Restrained. Held together.",
-            instructions: {
-                quiet_tonal: [
+        "1": {
+            "startTime": 0,
+            "endTime": 60,
+            "title": "Devout Counterpoint",
+            "description": "Quiet. Restrained. Held together.",
+            "instructions": {
+                "quiet_tonal": [
                     "Good. Keep it contained.",
-                    "Stay inside the line.",
+                    "how did we end up here.",
                     "Let it remain devotional."
                 ],
-                medium: [
+                "medium": [
                     "Softer.",
                     "Keep it gentle."
                 ],
-                loud: [
+                "loud": [
                     "Reduce. Not yet.",
-                    "Dial it back."
+                    "not so much! Cuidado te."
                 ],
-                noisy: [
-                    "Keep it clean."
+                "noisy": [
+                    "Keep it clean. Noise later"
                 ],
-                silence: [
+                "silence": [
                     "A small gesture is enough."
                 ]
             }
         },
-        2: {
-            startTime: 50,
-            endTime: 80,
-            title: "A Small Melody Appears",
-            description: "A small idea emerges briefly.",
-            instructions: {
-                tonal_melodic: [
+        "2": {
+            "startTime": 60,
+            "endTime": 90,
+            "title": "A Small Melody Appears, think of your chant for later",
+            "description": "A small idea emerges briefly. Repeat it",
+            "instructions": {
+                "tonal_melodic": [
                     "Yes — let a small idea appear.",
                     "Repeat that softly.",
-                    "Bring that forward briefly."
+                    "Bring it out just briefly."
                 ],
-                rhythmic: [
-                    "Let the pattern settle."
+                "rhythmic": [
+                    "Let this pattern settle."
                 ],
-                noisy: [
+                "noisy": [
                     "Simplify."
                 ],
-                loud: [
+                "loud": [
                     "Keep it subtle."
                 ],
-                silence: [
+                "silence": [
                     "Offer a brief motif."
                 ]
             }
         },
-        3: {
-            startTime: 80,
-            endTime: 150,
-            title: "Breakage",
-            description: "The order begins to fracture.",
-            instructions: {
-                quiet_tonal: [
-                    "Widen the tension.",
-                    "Pull the phrases apart."
+        "3": {
+            "startTime": 90,
+            "endTime": 180,
+            "title": "Descent",
+            "description": "Things are falling apart.",
+            "instructions": {
+                "quiet_tonal": [
+                    "More charachter. As Anto would say",
+                    "clusters could be good."
                 ],
-                dissonant: [
-                    "Let it crack open.",
-                    "Twist the harmony further."
+                "dissonant": [
+                    " more clusters could be good.",
+                    " things are really falling apart."
                 ],
-                noisy: [
-                    "Roughen it slowly."
+                "noisy": [
+                    "build slowly, popes were not made in a day."
                 ],
-                loud: [
-                    "Build in waves, not bursts."
+                "loud": [
+                    "pull back! or do that again!"
                 ],
-                silence: [
+                "silence": [
                     "Keep it moving."
                 ]
             }
         },
-        4: {
-            startTime: 150,
-            endTime: 220,
-            title: "Chaos",
-            description: "The structure collapses.",
-            instructions: {
-                loud: [
-                    "Lean into the disorder.",
-                    "Let it swirl.",
-                    "Flood the texture."
+        "4": {
+            "startTime": 180,
+            "endTime": 270,
+            "title": "Chaos",
+            "description": "collapse.",
+            "instructions": {
+                "loud": [
+                    "all manic.",
+                    "i should not even hear notes now.",
+                    "there are arm clusters you know."
                 ],
-                noisy: [
-                    "Keep it agitated.",
-                    "More friction."
+                "noisy": [
+                    "the more agitated the better i always say.",
+                    "I think you can add even more friction."
                 ],
-                quiet_tonal: [
-                    "More force."
+                "quiet_tonal": [
+                    "you need way more. This is the big section"
                 ],
-                tonal_melodic: [
-                    "Hold that flash for a breath."
+                "tonal_melodic": [
+                    "ooh small harmony, keep that a secret."
                 ],
-                silence: [
-                    "Throw something back into the room."
+                "silence": [
+                    "more!!! HENRY!!!!!!!."
                 ]
             }
         },
-        5: {
-            startTime: 220,
-            endTime: 300,
-            title: "Return of the Melody",
-            description: "A single line rises from the noise.",
-            chant_sequence: [
-                "It is time. Offer the line.",
+        "5": {
+            "startTime": 270,
+            "endTime": 360,
+            "title": "Melody comes back, but be patient",
+            "description": "now we bring back something we can hum.",
+            "chant_sequence": [
+                "Slowly bring back in parts of the melody. Chaos still around it",
+                "Not all at once. Its mixed in. hardly there",
                 "Prophecy loves company.",
-                "Sing it.",
-                "Again."
+                "hum it a bit.",
+                "Once it has emerged keep repeating"
             ],
-            instructions: {
-                tonal_melodic: [
-                    "Yes — something returns.",
-                    "Lift that line above everything.",
-                    "Let that thread lead."
+            "instructions": {
+                "tonal_melodic": [
+                    "Yes exactly, nice to be back here.",
+                    "how nice, bring it out of the chaos.",
+                    "nice to let something slowly emerge."
                 ],
-                medium: [
-                    "Give the melody weight."
+                "medium": [
+                    "Give the melody weight, let the chaos fall away...slowly!"
                 ],
-                noisy: [
-                    "Clear space around the line."
+                "noisy": [
+                    "Clear space for the melody."
                 ],
-                quiet_tonal: [
-                    "Bring it forward."
+                "quiet_tonal": [
+                    "more melody! but let the chaos continue."
                 ]
             }
         },
-        6: {
-            startTime: 300,
-            endTime: 380,
-            title: "Chant With the Room",
-            description: "The room joins the prophecy.",
-            instructions: {
-                rhythmic: [
-                    "Keep it steady."
+        "6": {
+            "startTime": 360,
+            "endTime": 480,
+            "title": "Chant With the Room",
+            "description": "The room joins the prophecy.",
+            "instructions": {
+                "rhythmic": [
+                    "Keep it steady. Sing it!"
                 ],
-                loud: [
+                "loud": [
                     "Hold this level.",
                     "Invite them."
                 ],
-                medium: [
+                "medium": [
                     "Let them take it."
                 ],
-                silence: [
-                    "You may grow it again."
+                "silence": [
+                    "keep going! Its supoposed to be monotenous, its life."
                 ],
-                quiet_tonal: [
-                    "Guide them gently."
+                "quiet_tonal": [
+                    "some more, give them confidence."
                 ]
             }
         },
-        7: {
-            startTime: 380,
-            endTime: 420,
-            title: "Dissolution",
-            description: "The prophecy fades.",
-            instructions: {
-                medium: [
-                    "Quieter now."
+        "7": {
+            "startTime": 480,
+            "endTime": 540,
+            "title": "Dissolution",
+            "description": "The prophecy fades. Repeating and slowly fading away",
+            "instructions": {
+                "medium": [
+                    "Quieter now. still singing! Repeating. I want this stuck in my head"
                 ],
-                quiet_tonal: [
-                    "Let it fall away."
+                "quiet_tonal": [
+                    "Let it fall away. still singing! Keep repeating. We will never get it out of our heads"
                 ],
-                silence: [
+                "silence": [
                     "This can end whenever you’re ready."
                 ]
             }
